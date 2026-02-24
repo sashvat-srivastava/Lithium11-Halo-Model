@@ -27,8 +27,8 @@ The simulation successfully reproduces the structural separation characteristic 
 These results provide a quantitative basis for understanding the anomalously large reaction cross-sections observed in neutron-rich matter.
 
 ## Repository Structure
-* `halo_model.py`: Core Python engine for density calculation and numerical integration.
-* `Computational_Model_Lithium11.pdf`: Full technical report detailing the theoretical basis and results.
+* `main.py`: Core Python engine for density calculation and numerical integration.
+* `project-report.pdf`: Full technical report detailing the theoretical basis and results.
 
 ## Dependencies
 * Python 3.x
